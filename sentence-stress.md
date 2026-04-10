@@ -11,29 +11,35 @@ Word stress →**pho**to
 Sentence stress →I **took** a **pho**to of it .  
 The kids want pizza for dinner.
 Painting and reading are my favorite hobbies .
-The kids want pizza for dinner.
-She has been to Australia.
-But she has not been to New Zealand.
+
+She has **been** to **Aus**tralia.
+But she has **not been** to New **Zea**land.
 
 * Why are some words stressed and others not?
--rule: words that carry meaning and information are stressed: the essential words to the message
+
+**-rule**: words that carry meaning and information are stressed: the essential words to the message
+
 E.g. nouns, verbs, adjectives, adverbs, negative auxiliaries， interrogatives
 
 Examples :
-The kids want pizza for dinner.
-There are onions, tomatoes and pepperoni in the fridge but no cheese.
+
+The **kids** **want** **pizza** for **di**nner.
+
+There are **on**ions, to**ma**toes and peppe**ron**i in the **fridge** but **no cheese.**
 
 These words are usually stressed:
-Nouns,
-Main verbs,
-Adjectives,
-Adverbs
-Words that negate,
+
+**Nouns,**
+**Main verbs,**
+**Adjectives,**
+**Adverbs**
+**Words that negate,**
 
 These words are usually not stressed:
-Articles,
-Prepositions,
-Affirmative auxiliary verbs
-pronoun,
-Conjunctions，
+
+**Articles,**
+**Prepositions,**
+**Affirmative auxiliary verbs**
+**pronoun,**
+**Conjunctions，**
 these words often experience vowel reduction 
