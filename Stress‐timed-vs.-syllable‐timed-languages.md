@@ -2,7 +2,7 @@
 
 这是一个非常重要的语音学概念，能解释为什么英语听起来"忽快忽慢"，而汉语、法语、西班牙语听起来则"每个字/音节很均匀"。
 
-## 简单来说
+简单来说
 
 - **重音定时语言 (Stress-timed)**：重音之间的间隔时间大致相等。
 
@@ -19,7 +19,7 @@ Syllable-timed languages
 
 - It doesn’t matter if the syllable is stressed or unstressed 
 
-## 核心区别一览表
+核心区别一览表
 
 | 维度 | 重音定时语言 (Stress-timed) | 音节定时语言 (Syllable-timed) |
 | :--- | :--- | :--- |
