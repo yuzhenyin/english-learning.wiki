@@ -5,7 +5,14 @@ Content words are stressed,
 Grammatical words are not.
 
 **1. Tonic /'tɒnɪk/ stress**  
+
+I'm _meeting_ my _friends_ at _school._  
 **2. Emphatic stress**  
+She was extremely _happy_.  
+=standard stress  
+She was _extremely _happy. 
+=(emphatic stress)emphasize how happy she is
+
 **3. Contrastive stress**  
 **4. New information stress**
 
