@@ -7,7 +7,8 @@ Then sentence stress really means which words within a sentence or an utterance 
 -what is stress? When a syllable is said louder and louder.
 
 Word stress →**pho**to
-Sentence stress →I took a photo of it .  
+
+Sentence stress →I **took** a **pho**to of it .  
 The kids want pizza for dinner.
 Painting and reading are my favorite hobbies .
 
