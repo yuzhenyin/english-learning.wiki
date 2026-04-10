@@ -27,7 +27,7 @@ The **kids** **want** **pizza** for **di**nner.
 
 There are **on**ions, to**ma**toes and peppe**ron**i in the **fridge** but **no cheese.**
 
-These words are usually stressed:
+* These words are usually stressed:
 
 **Nouns,**
 **Main verbs,**
@@ -35,7 +35,7 @@ These words are usually stressed:
 **Adverbs**
 **Words that negate,**
 
-<span style="color: red;"> These words are usually not stressed:
+* These words are usually not stressed:
 
 **Articles,**
 **Prepositions,**
