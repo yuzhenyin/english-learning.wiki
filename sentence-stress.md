@@ -3,8 +3,8 @@ Is the pattern of stressed and unstressed syllables in a language.
 It gives spoken English rhythm and beat. 
 句子重音是指在一个句子中，某些单词被读得更重、更清晰、更长，而其他单词被读得更轻、更快、更弱的现象。
 
-Then sentence stress really means which words within a sentence or an utterance of stress so I put the word photo  in the sentence for you and we’ve got ‘I took a photo of it’  so took and photo are the main word that are stressed in the sentence. 
--what is stress? When a syllable is said louder and louder.
+Then sentence stress really means which words within a sentence or an utterance of stress， so I put the word photo in the sentence for you and we’ve got ‘I took a photo of it’  ，so took and photo are the main word that are stressed in the sentence. 
+**-what is stress? When a syllable is said louder and louder.**
 
 Word stress →**pho**to
 
