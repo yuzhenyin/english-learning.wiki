@@ -35,7 +35,7 @@ These words are usually stressed:
 **Adverbs**
 **Words that negate,**
 
-These words are usually not stressed:
+<span style="color: red;">These words are usually not stressed:
 
 **Articles,**
 **Prepositions,**
