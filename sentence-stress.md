@@ -11,7 +11,7 @@ Word stress →**pho**to
 Sentence stress →I **took** a **pho**to of it .  
 The kids want pizza for dinner.
 Painting and reading are my favorite hobbies .
-
+The kids want pizza for dinner.
 She has been to Australia.
 But she has not been to New Zealand.
 
