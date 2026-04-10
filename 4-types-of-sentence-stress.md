@@ -1,7 +1,7 @@
-What is sentence stress?
-It is stress(emphasis) on some words(syllables) in a sentence.
-In general,
-Content words are stressed,
+What is sentence stress?  
+It is stress(emphasis) on some words(syllables) in a sentence.  
+In general,  
+Content words are stressed,  
 Grammatical words are not.
 
 **1. Tonic /'tɒnɪk/ stress**  
