@@ -6,7 +6,7 @@ It gives spoken English rhythm and beat.
 Then sentence stress really means which words within a sentence or an utterance of stress so I put the word photo  in the sentence for you and we’ve got ‘I took a photo of it’  so took and photo are the main word that are stressed in the sentence. 
 -what is stress? When a syllable is said louder and louder.
 
-Word stress →photo
+Word stress →**pho**to
 Sentence stress →I took a photo of it .  
 The kids want pizza for dinner.
 Painting and reading are my favorite hobbies .
