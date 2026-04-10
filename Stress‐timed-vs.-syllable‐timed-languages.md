@@ -1,4 +1,4 @@
-# Stress-timed vs. Syllable-timed languages
+Stress-timed vs. Syllable-timed languages
 
 这是一个非常重要的语音学概念，能解释为什么英语听起来"忽快忽慢"，而汉语、法语、西班牙语听起来则"每个字/音节很均匀"。
 
