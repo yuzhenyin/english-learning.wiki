@@ -4,7 +4,7 @@ In general,
 Content words are stressed,
 Grammatical words are not.
 
-**1. tonic /'tɒnɪk/ stress**
-**2. emphatic stress**
-**3. contrastive stress**
-**4. information stress**
+**1. Tonic /'tɒnɪk/ stress**  
+**2. Emphatic stress**  
+**3. Contrastive stress**  
+**4. New information stress**
