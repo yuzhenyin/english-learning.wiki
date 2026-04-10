@@ -4,20 +4,23 @@ Stress-timed vs. Syllable-timed languages
 
 简单来说
 
-- **重音定时语言 (Stress-timed)**：重音之间的间隔时间大致相等。
+## 重音定时语言 (Stress-timed)**：重音之间的间隔时间大致相等。
+Stressed-timed languages
 
--They have stressed syllables at regular intervals (规律间隔)
--that means, the time between one  stressed syllable and the next is roughly the same
-- Therefore, syllable do not last the same amount of time 
-- Unstressed syllable are shortened to fit its rhythm 
-- Therefore, there is usually vowel reduction because we say some words faster 
-- Other features are : contractions(缩略), elision, and weak forms 
+* They have stressed syllables at regular intervals (规律间隔)
+* that means, the time between one  stressed syllable and the next is roughly the same
+* Therefore, syllable do not last the same amount of time 
+* Unstressed syllable are shortened to fit its rhythm 
+* Therefore, there is usually vowel reduction because we say some words faster 
+* Other features are : contractions(缩略), elision, and weak forms 
 
-- **音节定时语言 (Syllable-timed)**：每个音节的时长大致相等。
+## 音节定时语言 (Syllable-timed)**：每个音节的时长大致相等。
+
 Syllable-timed languages 
--each syllable lasts more or less the same amount of time 
 
-- It doesn’t matter if the syllable is stressed or unstressed 
+* each syllable lasts more or less the same amount of time 
+
+* It doesn’t matter if the syllable is stressed or unstressed 
 
 核心区别一览表
 
@@ -28,5 +31,3 @@ Syllable-timed languages
 | **非重音音节** | 被极度压缩、弱读、连读 | 每个音节都清晰饱满 |
 | **典型语言** | 英语、德语、荷兰语、俄语、阿拉伯语 | 法语、西班牙语、意大利语、日语、汉语(普通话) |
 | **听感** | "嗒——嗒嗒——嗒" (轻重拍) | "嗒嗒嗒嗒嗒嗒" (均匀拍子) |
-
----
