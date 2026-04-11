@@ -21,8 +21,8 @@ How? We move the normal stress to another, and stress one word even more, withou
 She **cooked dinner** for us.(standard stress)  
 **She** cooked dinner for us. (not her husband or others)  
 
-Often used with:  
-  -determiners(this, that, those, these). 
+**Often used with:  **
+  -determiners(this, that, those, these)  
 e.g. I think I prefer **this **color.(not any of others).  
 
   -in question-answer statements  
