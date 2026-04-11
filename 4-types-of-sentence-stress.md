@@ -14,9 +14,12 @@ She was extremely _happy_.
 =standard stress  
 She was _extremely _happy. 
 =(emphatic stress)emphasize how happy she is  
-We often place emphatic stress on intensifier(强调词/加强语气的词),  
-e.g. terribly, extremely, utterly, really, completely, especially  
 
+We often place emphatic stress on intensifier(强调词/加强语气的词),   
+e.g. terribly, extremely, utterly, really, completely, especially  
+     so, too, very, 
+注意：传统语法会区分 so 后面通常接 that 从句（"I'm so tired that I can't move"），但作为 intensifier 使用时，它完全可以独立表达强烈语气。  
+    
 **3. Contrastive stress**  
 * Used when we want to send a **special** message , different from the neutral message  
 How? We move the normal stress to another, and stress one word even more, without changing the word order.  
