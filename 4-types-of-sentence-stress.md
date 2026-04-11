@@ -20,7 +20,13 @@ She was _extremely _happy.
 How? We move the normal stress to another, and stress one word even more, without changing the word order.  
 She **cooked dinner** for us.(standard stress)  
 **She** cooked dinner for us. (not her husband or others)  
-
+Often used with:  
+  -determiners(this, that, those, these). 
+e.g. I think I prefer **this **color.(not any of others). 
+  -in question-answer statements  
+e.g. A: Do you want pizza or pasta? B: **Pizza** please.(pizza has contrastive stress)  
+  -in a statement by one person  
+e.g. I'm very **good** at tidying, but I'm really **bad** at cooking. (good & bad have contrastive stress)  
 
 
 
