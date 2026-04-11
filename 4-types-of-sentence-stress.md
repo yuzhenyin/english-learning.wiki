@@ -7,16 +7,22 @@ Grammatical words （语法词， 功能词）are not.
 **1. Tonic /'tɒnɪk/ stress**  （Primary stress / Nuclear stress 主重音）
 
 I'm _meeting_ my _friends_ at _**school**._  
-* The last tonic stress receives the main stress. =school is more slightly stressed than "meeting" and "friends"
+* The last tonic stress receives the main stress. =**school** is more slightly stressed than "meeting" and "friends"
 
 **2. Emphatic stress**  
+* shows how extraordinary something is 
 She was extremely _happy_.  
 =standard stress  
 She was _extremely _happy. 
 =(emphatic stress)emphasize how happy she is
 
 **3. Contrastive stress**  
-**4. New information stress**
+She **cooked dinner** for us.(standard stress)  
+**She** cooked dinner for us. (not her husband or others)  
+**4. New information stress**  
+-Hi, nice to meet you, I'm a student here.  
+-Nice to meet you too, what do you study?  
+-I study **linguistics** at the UPC.
 
 
 类型 | 核心目的 | 重读依据
