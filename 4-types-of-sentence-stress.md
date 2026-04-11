@@ -13,7 +13,9 @@ I'm _meeting_ my _friends_ at _**school**._
 She was extremely _happy_.  
 =standard stress  
 She was _extremely _happy. 
-=(emphatic stress)emphasize how happy she is
+=(emphatic stress)emphasize how happy she is  
+We often place emphatic stress on intensifier(强调词/加强语气的词),  
+e.g. terribly, extremely, utterly, really, completely, especially  
 
 **3. Contrastive stress**  
 * Used when we want to send a **special** message , different from the neutral message  
