@@ -1,12 +1,14 @@
-What is sentence stress?  
+# What is sentence stress?  
 It is stress(emphasis) on some words(syllables) in a sentence.  
 In general,  
-Content words are stressed,  
-Grammatical words are not.
+Content words （words with meaning:实义词，内容词）are stressed,  
+Grammatical words （语法词， 功能词）are not.
 
-**1. Tonic /'tɒnɪk/ stress**  
+**1. Tonic /'tɒnɪk/ stress**  （Primary stress / Nuclear stress 主重音）
 
-I'm _meeting_ my _friends_ at _school._  
+I'm _meeting_ my _friends_ at _**school**._  
+* The last tonic stress receives the main stress. =school is more slightly stressed than "meeting" and "friends"
+
 **2. Emphatic stress**  
 She was extremely _happy_.  
 =standard stress  
