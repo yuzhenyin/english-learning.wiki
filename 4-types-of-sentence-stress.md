@@ -33,5 +33,6 @@ She **cooked dinner** for us.(standard stress)
 情感重音 | 表达强烈情绪 | 情绪强度
 新信息重音 | 区分新旧信息 | 信息在语境中的新颖性
 
-
+We use sentence stress to focus what is important, if you place the sentence stress wrong, you send an incorrect  
+message, or you confuse the listener.  
 
