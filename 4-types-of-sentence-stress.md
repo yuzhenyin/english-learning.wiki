@@ -5,7 +5,6 @@ Content words （words with meaning:实义词，内容词）are stressed,
 Grammatical words （语法词， 功能词）are not.
 
 **1. Tonic /'tɒnɪk/ stress**  （Primary stress / Nuclear stress 主重音）
-
 I'm _meeting_ my _friends_ at _**school**._  
 * The last tonic stress receives the main stress. =**school** is more slightly stressed than "meeting" and "friends"
 
@@ -19,6 +18,8 @@ She was _extremely _happy.
 **3. Contrastive stress**  
 She **cooked dinner** for us.(standard stress)  
 **She** cooked dinner for us. (not her husband or others)  
+
+
 **4. New information stress**  
 -Hi, nice to meet you, I'm a student here.  
 -Nice to meet you too, what do you study?  
