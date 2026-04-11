@@ -16,8 +16,12 @@ She was _extremely _happy.
 =(emphatic stress)emphasize how happy she is
 
 **3. Contrastive stress**  
+* Used when we want to send a **special** message , different from the neutral message  
+How? We move the normal stress to another, and stress one word even more, without changing the word order.  
 She **cooked dinner** for us.(standard stress)  
 **She** cooked dinner for us. (not her husband or others)  
+
+
 
 
 **4. New information stress**  
