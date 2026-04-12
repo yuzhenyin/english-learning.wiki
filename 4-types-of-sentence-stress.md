@@ -1,4 +1,4 @@
-What is sentence stress?  
+**What is sentence stress?  **
 It is stress(emphasis) on some words(syllables) in a sentence.  
 In general,  
 Content words （words with meaning:实义词，内容词）are stressed,  
@@ -7,6 +7,21 @@ Grammatical words （语法词， 功能词）are not.
 ## **1. Tonic /'tɒnɪk/ stress**  （Primary stress / Nuclear stress 主重音）
 I'm _meeting_ my _friends_ at _**school**._  
 * The last tonic stress receives the main stress. =**school** is more slightly stressed than "meeting" and "friends"
+
+PS:LLI rule(the last lexical item rule)  
+= the main stress falls on the last lexical item in a **tone unit**(=intonation phrase 语调短语)  
+unless the speaker wants to change the neutral(unmarked)meaning of the sentence.   
+
+e.g. She smiled into the CAMero. (CAM=main stress=tonic stress=nuclear stress)
+
+**So what is the lexical item?**  
+_nouns, adjectives, most verbs, adverbs_  
+
+Words that carry meaning, or we can call it content words  
+
+So what are the other words called, we call them function words.  
+They are articles, prepositions, conjunctions, auxiliary verbs, modal verbs, pronouns...  
+They hold the syntax(grammar words) together.  
 
 ## **2. Emphatic stress**  
 * shows how extraordinary something is 
