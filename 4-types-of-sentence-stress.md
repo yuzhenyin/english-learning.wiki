@@ -20,11 +20,12 @@ _nouns, adjectives, most verbs, adverbs_
 Words that carry meaning, or we can call it content words  
 
 So what are the other words called, we call them function words.  
-They are articles, prepositions, conjunctions, auxiliary verbs, modal verbs, pronouns...  
+They are articles, prepositions, conjunctions, auxiliary verbs, modal verbs, pronouns... 
+ 
 They hold the syntax(grammar words) together.  
 
 e.g. I don't know what are you talking about? What is the last lexical item?  It's **talk**.  
-
+总之，Tonic stress 就是一个语调单元里最后一个、最重要的重音，它告诉听众“这句话的核心信息在这里”，并伴随明显的音高变化。
 
 ## **2. Emphatic stress**  
 shows how extraordinary something is 
