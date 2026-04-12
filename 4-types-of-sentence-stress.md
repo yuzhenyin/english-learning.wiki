@@ -23,8 +23,11 @@ So what are the other words called, we call them function words.
 They are articles, prepositions, conjunctions, auxiliary verbs, modal verbs, pronouns...  
 They hold the syntax(grammar words) together.  
 
+e.g. I don't know what are you talking about? What is the last lexical item?  It's **talk**.  
+
+
 ## **2. Emphatic stress**  
-* shows how extraordinary something is 
+shows how extraordinary something is 
 She was extremely _happy_.  
 =standard stress  
 She was _extremely _happy. 
