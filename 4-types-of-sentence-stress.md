@@ -8,11 +8,22 @@ Grammatical words （语法词， 功能词）are not.
 I'm _meeting_ my _friends_ at _**school**._  
 * The last tonic stress receives the main stress. =**school** is more slightly stressed than "meeting" and "friends"
 
-PS:LLI rule(the last lexical item rule)  
+PS:**LLI rule(the last lexical item rule)  **
 = the main stress falls on the last lexical item in a **tone unit**(=intonation phrase 语调短语)  
 unless the speaker wants to change the neutral(unmarked)meaning of the sentence.   
 
 e.g. She smiled into the CAMero. (CAM=main stress=tonic stress=nuclear stress)
+Exceptions to the LLI rule  
+1. old information : The best cake is chocolate cake. (the nucleus is not on the last lexical item because information is old, not new, we talked about it before)  
+2. synonym : He gave her a bouquet of roses, her favorite flowers.(flower is near synonym with a bouquet of roses, so the nucleus is "favorite")  
+3. context (上下文语境) 
+4. empty words (words that have low semantic content) 
+   e.g. people, things, that woman, this guy, stuff, place  
+   - He just do it to an**noy** people. (people is empty words, so the real last lexical item is annoy)  
+   - I **love** that place. 
+5. contrastive stress: when we move the normal stress to change the meaning  
+   - She bought the coat. (coat should be stressed normally, but if we change the stress on "bought" or "she ", the meaning is changed)  
+
 
 **So what is the lexical item?**  
 _nouns, adjectives, most verbs, adverbs_  
