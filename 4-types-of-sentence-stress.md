@@ -8,7 +8,7 @@ Grammatical words （语法词， 功能词）are not.
 I'm _meeting_ my _friends_ at _**school**._  
 * The last tonic stress receives the main stress. =**school** is more slightly stressed than "meeting" and "friends"
 
-PS:**LLI rule(the last lexical item rule)  **
+PS:**LLI rule(the last lexical item rule)  **  
 = the main stress falls on the last lexical item in a **tone unit**(=intonation phrase 语调短语)  
 unless the speaker wants to change the neutral(unmarked)meaning of the sentence.   
 
