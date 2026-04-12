@@ -1,4 +1,4 @@
-**What is sentence stress?  **
+**What is sentence stress?**  
 It is stress(emphasis) on some words(syllables) in a sentence.  
 In general,  
 Content words （words with meaning:实义词，内容词）are stressed,  
