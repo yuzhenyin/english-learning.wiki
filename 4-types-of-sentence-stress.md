@@ -1,14 +1,14 @@
-# What is sentence stress?  
+What is sentence stress?  
 It is stress(emphasis) on some words(syllables) in a sentence.  
 In general,  
 Content words （words with meaning:实义词，内容词）are stressed,  
 Grammatical words （语法词， 功能词）are not.
 
-**1. Tonic /'tɒnɪk/ stress**  （Primary stress / Nuclear stress 主重音）
+## **1. Tonic /'tɒnɪk/ stress**  （Primary stress / Nuclear stress 主重音）
 I'm _meeting_ my _friends_ at _**school**._  
 * The last tonic stress receives the main stress. =**school** is more slightly stressed than "meeting" and "friends"
 
-**2. Emphatic stress**  
+## **2. Emphatic stress**  
 * shows how extraordinary something is 
 She was extremely _happy_.  
 =standard stress  
@@ -20,7 +20,7 @@ e.g. terribly, extremely, utterly, really, completely, especially
      so, too, very, 
 注意：传统语法会区分 so 后面通常接 that 从句（"I'm so tired that I can't move"），但作为 intensifier 使用时，它完全可以独立表达强烈语气。  
     
-**3. Contrastive stress**  
+## **3. Contrastive stress**  
 * Used when we want to send a **special** message , different from the neutral message  
 How? We move the normal stress to another, and stress one word even more, without changing the word order.  
 She **cooked dinner** for us.(standard stress)  
@@ -38,7 +38,7 @@ e.g. I'm very **good** at tidying, but I'm really **bad** at cooking. (good & ba
 
 
 
-**4. New information stress**  
+## **4. New information stress**  
 -Hi, nice to meet you, I'm a student here.  
 -Nice to meet you too, what do you study?  
 -I study **linguistics** at the UPC.
