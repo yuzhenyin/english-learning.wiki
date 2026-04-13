@@ -5,7 +5,7 @@ It's about how pitch changes in a language to express:
 * meaning(grammatical function)  
 * attitude
 
-**Patterns of intonation: ** 
+**Patterns of intonation:**
 1. falling⬇️ : statements  
 2. rising⬆️ : yes/no questions  
 3. fall-rise  :not sure, polite  
