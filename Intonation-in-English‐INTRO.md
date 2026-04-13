@@ -1,4 +1,5 @@
-What is intonation? It's a feature of pronunciation like stress, rhythm, and etc.  
+**What is intonation?**  
+It's a feature of pronunciation like stress, rhythm, and etc.  
 It's the music of speech.(语言的音乐性，语言的旋律)  
 It's how our voice falls and rises when we speak, or changes in pitch.  
 It's about how pitch changes in a language to express:  
@@ -10,3 +11,13 @@ It's about how pitch changes in a language to express:
 2. rising⬆️ : yes/no questions  
 3. fall-rise  :not sure, polite  
 4. rise-fall : excited or sarcasm  
+
+**3 Ts of intonation:**
+
+Tonality(调性): refers to how speech is divided up into pieces, also "tone unit", "intonation phrase" or "intonation unit"  
+e.g. She ordered a cake // with cream on it. (one sentence with 2 tone units)  
+
+Tonicity（调核）:  refers to the location of the most prominent syllable in a tone unit, 
+           what to stress and focus on  
+also = "tonic syllable", each tone unit has only one tonic syllable.  
+Tone（调型）:  
