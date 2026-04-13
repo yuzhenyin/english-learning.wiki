@@ -1,8 +1,9 @@
-What is intonation? It's a feature of pronunciation like stress, rhythm, and etc.  It's the music of speech.(语言的音乐性，语言的旋律)  
+What is intonation? It's a feature of pronunciation like stress, rhythm, and etc.  
+It's the music of speech.(语言的音乐性，语言的旋律)  
 It's how our voice falls and rises when we speak, or changes in pitch.  
 It's about how pitch changes in a language to express:  
-meaning(grammatical function)  
-attitude
+* meaning(grammatical function)  
+* attitude
 
 **Patterns of intonation: ** 
 1. falling⬇️ : statements  
