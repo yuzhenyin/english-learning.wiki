@@ -23,5 +23,5 @@ also = "tonic syllable", each tone unit has only one tonic syllable.
 e.g. She ordered a **cake** // with **cream **on it. (cake and cream are tonicity or nucleus)  
 Tone（调型）:  refers to the pitch movement within a tone unit  
               = which pitch movement is used on the tonic syllable, e.g. fall, rise, fall-rise, or rise-fall  
-              e.g. She ordered a cake **(rising)** // with cream**(falling)** on it. 
+              e.g. She ordered a cake **(rising)** // with cream **(falling)** on it. 
 
