@@ -20,4 +20,8 @@ e.g. She ordered a cake // with cream on it. (one sentence with 2 tone units)
 Tonicity（调核）:  refers to the location of the most prominent syllable in a tone unit, 
            what to stress and focus on  
 also = "tonic syllable", each tone unit has only one tonic syllable.  
-Tone（调型）:  
+e.g. She ordered a **cake** // with **cream **on it. (cake and cream are tonicity or nucleus)  
+Tone（调型）:  refers to the pitch movement within a tone unit  
+              = which pitch movement is used on the tonic syllable, e.g. fall, rise, fall-rise, or rise-fall  
+              e.g. She ordered a cake **(rising)** // with cream**(falling)** on it. 
+
