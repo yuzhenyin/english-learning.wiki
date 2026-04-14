@@ -55,4 +55,4 @@ pro.test
 re.cord  
 su.spect  
 
-[text](url)
+[更多同形异类词详见](https://github.com/yuzhenyin/english-learning/wiki/Heteronyms---Heterophones%EF%BC%88%E5%90%8C%E5%BD%A2%E5%BC%82%E7%B1%BB%E8%AF%8D%EF%BC%89)
