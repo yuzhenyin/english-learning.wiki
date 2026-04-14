@@ -44,7 +44,7 @@ be.lieve   a.void
 
 3. Words that can be nouns & verbs  
 
-_1st syllable_   _2nd syllable _     
+_1st syllable  2nd syllable_   
 
  NOUNS            VERBS   
 pro.test        pro.test  
