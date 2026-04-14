@@ -49,7 +49,7 @@ pro.test
 rec.ord                      
 sus.pect  
                       
-**VERBS(2nd syllable)**
+**VERBS(2nd syllable)**  
 pro.test  
 re.cord  
 su.spect  
