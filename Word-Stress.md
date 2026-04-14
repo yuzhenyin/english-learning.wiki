@@ -85,8 +85,8 @@ notebook | note·book | 第一音节 | 笔记本
 seafood | sea·food | 第一音节 | 海鲜
 website | web.site | 第一音节 | 网站           
 teapot | tea.pot | 第一音节 ｜ 茶壶
-moonlight | moon.light | 第一音节 ｜ 月光
-bathroom | bath.room | 第一音节 ｜ 浴室
+moonlight | moon.light | 第一音节 | 月光
+bathroom | bath.room | 第一音节 | 浴室
 
         
      
