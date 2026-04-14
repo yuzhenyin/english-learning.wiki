@@ -90,10 +90,21 @@ bathroom | bath.room | 第一音节 | 浴室
 
 Rules #6. Compound adjectives are stressed on 2nd syllables.  
 
+
+
+重音位置 | 常见构成方式 | 典型例子 | 重音模式 | 规律说明
+-- | -- | -- | -- | --
+重音在第一个词 | 形容词/副词 + 过去分词(核心评价在第一个词) | ˈbad-temperedˈhard-workingˈwell-knownˈshort-sighted | ˈX-Y | 第一个词决定核心含义：“坏脾气”关键是“坏”
+重音在第一个词 | 形容词/名词 + 现在分词(描述动作方式) | ˈeasy-goingˈslow-movingˈlong-lasting | ˈX-Y | 第一个词描述动作的方式或程度
+重音在第一个词 | 数词 + 名词(表示度量) | ˈfive-pageˈthree-hourˈtwo-door | ˈX-Y | 数字是精确信息，自然重读
+重音在第二个词(修正后) | 形容词 + 身体部位/特征名词 + ed | ˌold-ˈfashionedˌabsent-ˈmindedˌcold-ˈbloodedˌfair-ˈskinned | ˌX-ˈY | 第二个词（特征）是被描述的中心
+重音在第二个词(修正后) | 比喻强调结构(名词 + 形容词) | ˌice-ˈcoldˌrock-ˈhardˌpaper-ˈthinˌworld-ˈfamous | ˌX-ˈY | 第一个词是比喻，第二个词是核心属性。比喻词起强调作用，重音落在被强调的属性上
+
+
+
 Rule #7. Phrasal verbs are stressed on the particles(小品词),    
          because the particle makes the big difference, it changes the meaning of turn.  
 
 e.g. turn **on, up, down, into, off, over**  
 
         
-    /{{IPA|ˈwɜːkə ˌfaɪl}} 
