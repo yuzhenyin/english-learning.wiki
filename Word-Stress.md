@@ -69,3 +69,24 @@ Rule #4. Prefixes & suffixes are usually not stressed.
 
 But suffixes can sometimes move the word stress.  
 e.g. pho.to.graph [/'fəʊtəɡrɑːf/] vs pho.to.grapher [/fə'tɒɡrəfə(r)/]  
+
+Rule #5. Compound Nouns
+are put together by two nouns to create a new noun with new meaning  
+
+Compound Noun | 音节划分 | 重音位置 | 中文释义
+-- | -- | -- | --
+blackboard | black·board | 第一音节 | 黑板
+textbook | text·book | 第一音节 | 课本
+football | foot·ball | 第一音节 | 足球
+birthday | birth·day | 第一音节 | 生日
+sunlight | sun·light | 第一音节 | 阳光
+toothbrush | tooth·brush | 第一音节 | 牙刷
+notebook | note·book | 第一音节 | 笔记本
+seafood | sea·food | 第一音节 | 海鲜
+website | web.site | 第一音节 | 网站           
+teapot | tea.pot | 第一音节 ｜ 茶壶
+moonlight | moon.light | 第一音节 ｜ 月光
+bathroom | bath.room | 第一音节 ｜ 浴室
+
+        
+     
