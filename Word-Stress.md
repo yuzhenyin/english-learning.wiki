@@ -43,6 +43,7 @@ en.joy     im.prove
 be.lieve   a.void  
 
 3. Words that can be nouns & verbs  
+“名词一，动词二，重音一变词性换”  
 
 **NOUNS(1st syllable)**            
 pro.test                      
@@ -53,3 +54,5 @@ sus.pect
 pro.test  
 re.cord  
 su.spect  
+
+[text](url)
