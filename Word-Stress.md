@@ -106,4 +106,8 @@ Rule #7. Phrasal verbs are stressed on the particles(小品词),
 
 e.g. turn **on, up, down, into, off, over**  
 
+Rule #8. Abbreviations are stressed on the last letter.  
+e.g. A**I**, U**K**, FY**I**, ADH**D**
+
+
         
