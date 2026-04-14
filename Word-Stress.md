@@ -17,11 +17,19 @@ How do we identify word stress? Identity the syllable
 e.g. Saturday = Sat /ur /day , /Sat/ is the stress syllable.  
 
 Important: word stress impacts  quality of vowel sounds  
-coffee, campaign, if we stress the word incorrectly, people might misunderstanding your meaning.  
+e.g. coffee, campaign, if we stress the word incorrectly, people might misunderstanding your meaning.  
+des.ert vs de.ssert 
 
 What about unstressed words?  
 e.g. a, for, some, and  
 Two pronunciation:  
 full form & weak form  
+
+What is secondary stress?  
+e.g. pronunciation = pro.nun.ci.a.tion  /a/ is stressed, /nun/ is secondary stress.  
+
+What are the rules?  
+
+
 
 
