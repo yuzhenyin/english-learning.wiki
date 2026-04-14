@@ -38,9 +38,14 @@ per.fect  ear.ly
 
 Rule #2. Verbs with 2 syllables are often stressed on the 2nd syllable  
 
-ac.cept    re.spond  
-en.joy     im.prove  
-be.lieve   a.void  
+拆分音节 | 完整单词 | 音标（英） | 词性 | 中文释义
+-- | -- | -- | -- | --
+ac·cept | accept | /əkˈsept/ | v. | 接受；认可
+re·spond | respond | /rɪˈspɒnd/ | v. | 回应；作出反应
+en·joy | enjoy | /ɪnˈdʒɔɪ/ | v. | 享受；喜爱
+im·prove | improve | /ɪmˈpruːv/ | v. | 改善；提高
+be·lieve | believe | /bɪˈliːv/ | v. | 相信；认为
+a·void | avoid | /əˈvɔɪd/ | v. | 避免；避开
 
 Rule #3. Words that can be nouns & verbs  
 “名词一，动词二，重音一变词性换”  
