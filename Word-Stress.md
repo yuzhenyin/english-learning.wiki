@@ -50,15 +50,11 @@ a·void | avoid | /əˈvɔɪd/ | v. | 避免；避开
 Rule #3. Words that can be nouns & verbs  
 “名词一，动词二，重音一变词性换”  
 
-**NOUNS(1st syllable)**            
-pro.test                      
-rec.ord                      
-sus.pect  
-                      
-**VERBS(2nd syllable)**  
-pro.test  
-re.cord  
-su.spect  
+Nouns (1st syllable stress) | Verbs (2nd syllable stress)
+-- | --
+pro.test | pro.test
+rec.ord | re.cord
+sus.pect | su.spect
 
 [更多同形异类词详见](https://github.com/yuzhenyin/english-learning/wiki/Heteronyms---Heterophones%EF%BC%88%E5%90%8C%E5%BD%A2%E5%BC%82%E7%B1%BB%E8%AF%8D%EF%BC%89)  
 
