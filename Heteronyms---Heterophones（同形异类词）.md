@@ -38,3 +38,5 @@ perfect | ˈper·fect（完美的） | per·ˈfect（使完美） | 使完美
 moderate | ˈmod·er·ate（温和的/温和派） | ˈmod·er·ate（节制/主持） | 注意：重音不变？实际上 moderate 动名重音相同，都是第一音节
 separate | ˈsep·a·rate（分离的） | ˈsep·a·rate（分离） | 重音相同
 
+
+有些词不是靠重音移动来区分，而是靠词尾辅音清浊（如 house 名词 /s/ vs. 动词 /z/）。
