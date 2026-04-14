@@ -5,11 +5,23 @@ The syllable is stressed.
 syllable =small unit containing only one vowel sound 
 primary stress: within a word only one syllable is stressed.  
 
-stress syllable has certain features:  
+**Stress syllable has certain features:**  
 -longer  
 -louder  
 -change in pitch(higher pitch)  
 -more clearly  
--larger facial movements
- 
+-larger facial movements  
+e.g.  banana /bə'nɑːnə/  
+
+How do we identify word stress? Identity the syllable  
+e.g. Saturday = Sat /ur /day , /Sat/ is the stress syllable.  
+
+Important: word stress impacts  quality of vowel sounds  
+coffee, campaign, if we stress the word incorrectly, people might misunderstanding your meaning.  
+
+What about unstressed words?  
+e.g. a, for, some, and  
+Two pronunciation:  
+full form & weak form  
+
 
