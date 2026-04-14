@@ -2,7 +2,7 @@ Word stress（单词重音）是一个单词内部哪个音节读得最重、最
 
 =one syllable in the word is more prominent  
 The syllable is stressed.  
-syllable =small unit containing only one vowel sound 
+syllable = small unit containing only one vowel sound 
 primary stress: within a word only one syllable is stressed.  
 
 **Stress syllable has certain features:**  
@@ -29,20 +29,20 @@ What is secondary stress?
 e.g. pronunciation = pro.nun.ci.a.tion  /a/ is stressed, /nun/ is secondary stress.  
 
 What are the rules?  How do we know which syllable is stressed?
-1. Common nouns & adjective with 2 syllables are usually stressed on the 1st syllable.  
+Rule #1. Common nouns & adjective with 2 syllables are usually stressed on the 1st syllable.  
 
 wa.ter    app.le  
 lit.tle   ta.ble  
 gar.den   happ.y  
 per.fect  ear.ly  
 
-2. Verbs with 2 syllables are often stressed on the 2nd syllable  
+Rule #2. Verbs with 2 syllables are often stressed on the 2nd syllable  
 
 ac.cept    re.spond  
 en.joy     im.prove  
 be.lieve   a.void  
 
-3. Words that can be nouns & verbs  
+Rule #3. Words that can be nouns & verbs  
 “名词一，动词二，重音一变词性换”  
 
 **NOUNS(1st syllable)**            
@@ -55,4 +55,18 @@ pro.test
 re.cord  
 su.spect  
 
-[更多同形异类词详见](https://github.com/yuzhenyin/english-learning/wiki/Heteronyms---Heterophones%EF%BC%88%E5%90%8C%E5%BD%A2%E5%BC%82%E7%B1%BB%E8%AF%8D%EF%BC%89)
+[更多同形异类词详见](https://github.com/yuzhenyin/english-learning/wiki/Heteronyms---Heterophones%EF%BC%88%E5%90%8C%E5%BD%A2%E5%BC%82%E7%B1%BB%E8%AF%8D%EF%BC%89)  
+
+Rule #4. Prefixes & suffixes  
+
+Prefix  
+- im-  
+- un-  
+- mis-    
+- re-   
+
+Suffixes  
+- -tion  
+- -ful  
+- -ly  
+- -less  
