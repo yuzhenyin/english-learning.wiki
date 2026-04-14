@@ -58,7 +58,7 @@ sus.pect | su.spect
 
 [更多同形异类词详见](https://github.com/yuzhenyin/english-learning/wiki/Heteronyms---Heterophones%EF%BC%88%E5%90%8C%E5%BD%A2%E5%BC%82%E7%B1%BB%E8%AF%8D%EF%BC%89)  
 
-Rule #4. Prefixes & suffixes  
+Rule #4. Prefixes & suffixes are usually not stressed.  
 
 | Prefixes  | Suffixes |
 |---------|----------|
@@ -66,3 +66,6 @@ Rule #4. Prefixes & suffixes
 | un-     | -ful     |
 | mis-    | -ly      |
 | re-     | -less    | 
+
+But suffixes can sometimes move the word stress.  
+e.g. pho.to.graph [/'fəʊtəɡrɑːf/] vs photographer [/fə'tɒɡrəfə(r)/]  
