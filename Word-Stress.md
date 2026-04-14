@@ -68,4 +68,4 @@ Rule #4. Prefixes & suffixes are usually not stressed.
 | re-     | -less    | 
 
 But suffixes can sometimes move the word stress.  
-e.g. pho.to.graph [/'fəʊtəɡrɑːf/] vs photographer [/fə'tɒɡrəfə(r)/]  
+e.g. pho.to.graph [/'fəʊtəɡrɑːf/] vs pho.to.grapher [/fə'tɒɡrəfə(r)/]  
