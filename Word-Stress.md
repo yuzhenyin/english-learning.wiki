@@ -88,8 +88,7 @@ teapot | tea.pot | 第一音节 | 茶壶
 moonlight | moon.light | 第一音节 | 月光
 bathroom | bath.room | 第一音节 | 浴室
 
-Rules #6. Compound adjectives are stressed on 2nd syllables.  
-
+Rules #6. Compound adjectives  
 
 
 重音位置 | 常见构成方式 | 典型例子 | 重音模式 | 规律说明
