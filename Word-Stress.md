@@ -46,7 +46,7 @@ be.lieve   a.void
 
 _1st syllable  2nd syllable_   
 
- NOUNS            VERBS   
+NOUNS            VERBS   
 pro.test        pro.test  
 rec.ord         re.cord    
 sus.pect        su.spect  
