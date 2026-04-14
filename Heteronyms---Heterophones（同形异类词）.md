@@ -17,4 +17,24 @@ desert | ˈdes·ert（沙漠） | de·ˈsert（抛弃） | 抛弃
 insult | ˈin·sult（侮辱） | in·ˈsult（侮辱） | 侮辱
 survey | ˈsur·vey（调查/测量） | sur·ˈvey（调查/审视） | 调查
 
-</div>
+
+单词 | 名词（第一音节） | 动词（第二音节） | 中文
+-- | -- | -- | --
+import | ˈim·port（进口/重要性） | im·ˈport（进口/意味） | 进口
+export | ˈex·port（出口） | ex·ˈport（出口） | 出口
+increase | ˈin·crease（增加） | in·ˈcrease（增加） | 增加
+decrease | ˈde·crease（减少） | de·ˈcrease（减少） | 减少
+refund | ˈre·fund（退款） | re·ˈfund（退款） | 退款
+reject | ˈre·ject（次品/被拒者） | re·ˈject（拒绝） | 拒绝
+rebel | ˈreb·el（反叛者） | re·ˈbel（反叛） | 反叛
+pervert | ˈper·vert（性变态者） | per·ˈvert（扭曲/误导） | 扭曲
+progress | ˈprog·ress（进步） | pro·ˈgress（进步） | 进步
+digest | ˈdi·gest（文摘/汇编） | di·ˈgest（消化） | 消化
+
+
+单词 | 名词/形容词 | 动词 | 中文
+-- | -- | -- | --
+perfect | ˈper·fect（完美的） | per·ˈfect（使完美） | 使完美
+moderate | ˈmod·er·ate（温和的/温和派） | ˈmod·er·ate（节制/主持） | 注意：重音不变？实际上 moderate 动名重音相同，都是第一音节
+separate | ˈsep·a·rate（分离的） | ˈsep·a·rate（分离） | 重音相同
+
