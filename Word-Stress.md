@@ -44,8 +44,12 @@ be.lieve   a.void
 
 3. Words that can be nouns & verbs  
 
-NOUNS(1st syllable)           VERBS(2nd syllable)  
-pro.test                      pro.test  
-rec.ord                       re.cord    
-sus.pect                      su.spect  
-
+**NOUNS(1st syllable)**            
+pro.test                      
+rec.ord                      
+sus.pect  
+                      
+**VERBS(2nd syllable)**
+pro.test  
+re.cord  
+su.spect  
