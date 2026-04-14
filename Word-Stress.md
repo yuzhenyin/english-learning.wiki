@@ -43,10 +43,10 @@ en.joy     im.prove
 be.lieve   a.void  
 
 3. Words that can be nouns & verbs  
-> 
 
-
-
-
-
+1st syllabel  2nd syllable  
+NOUNS         VERBS   
+pro.test      pro.test  
+rec.ord       re.cord    
+sus.pect      su.spect  
 
