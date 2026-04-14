@@ -28,7 +28,24 @@ full form & weak form
 What is secondary stress?  
 e.g. pronunciation = pro.nun.ci.a.tion  /a/ is stressed, /nun/ is secondary stress.  
 
-What are the rules?  
+What are the rules?  How do we know which syllable is stressed?
+1. Common nouns & adjective with 2 syllables are usually stressed on the 1st syllable.  
+
+wa.ter    app.le  
+lit.tle   ta.ble  
+gar.den   happ.y  
+per.fect  ear.ly  
+
+2. Verbs with 2 syllables are often stressed on the 2nd syllable  
+
+ac.cept    re.spond  
+en.joy     im.prove  
+be.lieve   a.void  
+
+3. Words that can be nouns & verbs  
+> 
+
+
 
 
 
