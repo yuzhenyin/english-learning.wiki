@@ -88,5 +88,12 @@ teapot | tea.pot | 第一音节 | 茶壶
 moonlight | moon.light | 第一音节 | 月光
 bathroom | bath.room | 第一音节 | 浴室
 
+Rules #6. Compound adjectives are stressed on 2nd syllables.  
+
+Rule #7. Phrasal verbs are stressed on the particles(小品词),    
+         because the particle makes the big difference, it changes the meaning of turn.  
+
+e.g. turn **on, up, down, into, off, over**  
+
         
-     
+    /{{IPA|ˈwɜːkə ˌfaɪl}} 
