@@ -59,14 +59,9 @@ su.spect
 
 Rule #4. Prefixes & suffixes  
 
-Prefix  
-- im-  
-- un-  
-- mis-    
-- re-   
-
-Suffixes  
-- -tion  
-- -ful  
-- -ly  
-- -less  
+| Prefixes  | Suffixes |
+|---------|----------|
+| im-     | -tion    |
+| un-     | -ful     |
+| mis-    | -ly      |
+| re-     | -less    | 
