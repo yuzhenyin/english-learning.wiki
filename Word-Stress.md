@@ -24,12 +24,13 @@ And remember, this has to do with the way English works and our sentence stress,
 2 syllable words: They all contain one stressed syllable & one unstressed syllable.  
 e.g. lesson  /'lesǝn/  apple /'æpǝl/ or /'æpl/ 双音节重读一般规律在第一个音节上重读  
 
+关于单音节➕前后缀的一句话口诀，前缀不抢重，中性后缀跟原词，-ese/-ee抢到底。  
 
 类型 | 重音规律 | 例子 | 重音位置
 -- | -- | -- | --
 单音节 + 前缀 | 重音在原词根（后半部分） | behind /bɪ'haɪnd/，about/ə'baʊt/， un'do, rew'rite, pre'pay /priː'peɪ/| 第二个音节
 单音节 + 中性后缀 | 重音不变，仍在原词根 | quickly, darkness, teacher | 第一个音节
-单音节 + 吸重音后缀 | 重音在后缀上 | Japanese, employee | 最后一个音节
+单音节 + 吸重音后缀 | 重音在后缀上 | Japanese, employee /ɪmˈplɔɪ.iː/ 或 /ˌemplɔɪˈiː/, engineer /ˌen.dʒɪˈnɪər/ | 最后一个音节
 
 
   
