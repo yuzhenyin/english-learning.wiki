@@ -22,8 +22,18 @@ And remember, this has to do with the way English works and our sentence stress,
 请记住，这与英语的运作方式以及我们的句子重音有关。简而言之，我们可以总结为：实词要重读，而语法词（虚词）不重读。
 
 2 syllable words: They all contain one stressed syllable & one unstressed syllable.  
-e.g. lesson  /'lesǝn/  
-behind [/bɪ'haɪnd/]
+e.g. lesson  /'lesǝn/  apple /'æpǝl/ or /'æpl/ 双音节重读一般规律在第一个音节上重读  
+
+
+类型 | 重音规律 | 例子 | 重音位置
+-- | -- | -- | --
+单音节 + 前缀 | 重音在原词根（后半部分） | behind /bɪ'haɪnd/，about/ə'baʊt/， un'do, rew'rite, pre'pay /priː'peɪ/| 第二个音节
+单音节 + 中性后缀 | 重音不变，仍在原词根 | quickly, darkness, teacher | 第一个音节
+单音节 + 吸重音后缀 | 重音在后缀上 | Japanese, employee | 最后一个音节
+
+
+  
+
 
 ***
 
