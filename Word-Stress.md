@@ -21,6 +21,8 @@ for /fɔː(r)/ , /fə(r)/ unstressed  = weak form used in connected speech.
 And remember, this has to do with the way English works and our sentence stress, and in short, we could summarize that content words are stressed, but grammar words are not stressed.  
 请记住，这与英语的运作方式以及我们的句子重音有关。简而言之，我们可以总结为：实词要重读，而语法词（虚词）不重读。
 
+***
+
 **Stress syllable has certain features:**  
 -longer  
 -louder  
