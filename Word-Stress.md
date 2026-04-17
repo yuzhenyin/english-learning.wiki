@@ -15,13 +15,16 @@ For the unstressed stress syllables, they usually contain a schwa sound /ǝ/, or
 e.g. children /'tʃɪl.drən/ ,about [/ə'baʊt/]  
 
 Not all words have primary and secondary stress. It depends a bit on the length of the word.  
-1 syllable words: they can be stressed or unstressed  
+
+1. 1 syllable words: they can be stressed or unstressed  
+
 form [/fɔːm/] = stressed  
 for /fɔː(r)/ , /fə(r)/ unstressed  = weak form used in connected speech.  
 And remember, this has to do with the way English works and our sentence stress, and in short, we could summarize that content words are stressed, but grammar words are not stressed.  
 请记住，这与英语的运作方式以及我们的句子重音有关。简而言之，我们可以总结为：实词要重读，而语法词（虚词）不重读。
 
-2 syllable words: They all contain one stressed syllable & one unstressed syllable.  
+2. 2 syllable words: They all contain one stressed syllable & one unstressed syllable.  
+
 e.g. lesson  /'lesǝn/  apple /'æpǝl/ or /'æpl/ 双音节重读一般规律在第一个音节上重读  
 
 关于单音节➕前后缀的一句话口诀，前缀不抢重，中性后缀跟原词，-ese/-ee抢到底。  
@@ -32,10 +35,12 @@ e.g. lesson  /'lesǝn/  apple /'æpǝl/ or /'æpl/ 双音节重读一般规律�
 单音节 + 中性后缀 | 重音不变，仍在原词根 | quickly, darkness, teacher | 第一个音节
 单音节 + 吸重音后缀 | 重音在后缀上 | Japanese, employee /ɪmˈplɔɪ.iː/ 或 /ˌemplɔɪˈiː/, engineer /ˌen.dʒɪˈnɪər/ | 最后一个音节
 
-
+3. Words with 3、4 or more syllables often have primary stress and secondary stress as well as unstressed syllables.  
+e.g. 4 syllable word: invitation /ˌɪnvɪ'teɪʃn/  
+5 syllable word: university /ˌjuːnɪ'vɜːsəti/  
+6 syllable word: responsibility /rɪˌspɒn.sə'bɪ.lə.ti/  
+counterintuitive /ˌkaʊntərɪn'tjuːɪtɪv/ 违反直觉的
   
-
-
 ***
 
 **Stress syllable has certain features:**  
