@@ -4,19 +4,19 @@
 是一个单词内部哪个音节读得最重、最长、最清晰——读错位置会让人听不懂或误解意思。  
 它和句子重音是两个层面，但一起构成英语的节奏感。  
 
-=one syllable in the word is more prominent  
 The syllable is stressed.  
+=one syllable in the word is more prominent  
+  
 syllable = small unit containing only one vowel sound 
 primary stress: within a word only one syllable is stressed.  
 
-Not all syllable are the same in a word, some are long&loud, some are short&quiet, some are in between, we call these  
+Not all syllable are the same in a word, some are long&loud, some are short&quiet, some are in between, we call these：   
 **3 Types of word stress:**  
-
 ***
 
-Primary stress: long&loud   
-Secondary stress: in between  
-Unstressed stress(tertiary第三的):  short&quiet  
+**Primary stress**: long&loud   
+**Secondary stress**: in between  
+**Unstressed stress**(tertiary第三的):  short&quiet  
 For the unstressed stress syllables, they usually contain a schwa sound /ǝ/, or sometimes a short /ɪ/ or/i/.  
 e.g. children /'tʃɪl.drən/ ,about [/ə'baʊt/]  
 
