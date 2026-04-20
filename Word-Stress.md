@@ -11,6 +11,9 @@ primary stress: within a word only one syllable is stressed.
 
 Not all syllable are the same in a word, some are long&loud, some are short&quiet, some are in between, we call these  
 **3 Types of word stress:**  
+
+***
+
 Primary stress: long&loud   
 Secondary stress: in between  
 Unstressed stress(tertiary第三的):  short&quiet  
