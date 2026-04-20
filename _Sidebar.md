@@ -1,6 +1,6 @@
-# 
+# A Guide to English Pronunciation Notes
 
-- [[Home-英语语音概要]]
+- [[Home-English Pronunciation Overview]]
 - [[Sentence Stress]]
   - [[4 types of sentence stress]]
   - [[Stress‐timed vs. syllable‐timed languages]]
