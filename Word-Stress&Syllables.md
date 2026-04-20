@@ -3,7 +3,7 @@
 
 是一个单词内部哪个音节读得最重、最长、最清晰——读错位置会让人听不懂或误解意思。  
 它和句子重音是两个层面，但一起构成英语的节奏感。  
-> 
+
 The syllable is stressed.  
 =one syllable in the word is more prominent  
   
@@ -17,6 +17,7 @@ Not all syllable are the same in a word, some are long&loud, some are short&quie
 **Primary stress**: long&loud   
 **Secondary stress**: in between  
 **Unstressed stress**(tertiary第三的):  short&quiet  
+
 For the unstressed stress syllables, they usually contain a schwa sound /ǝ/, or sometimes a short /ɪ/ or/i/.  
 e.g. children /'tʃɪl.drən/ ,about [/ə'baʊt/]  
 
