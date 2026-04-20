@@ -7,3 +7,4 @@
   - [[What is Pitch?]]
   - [[Intonation in English‐INTRO]]  
 - [[Word Stress]]
+  -[[Stress Rules]]
