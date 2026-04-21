@@ -32,11 +32,21 @@ The sounds are /m, n, ŋ, r, l/
 听力价值 | 帮助你准确判断音节数和听写这类单词
 
 
-
-
 符号 | 名称 | 含义
 -- | -- | --
-/ᵊ/ | 弱元音上标符号 | 表示一个极短、几乎听不见的 /ə/，也称为 epenthetic vowel（插入元音）或 transitional vowel（过渡元音）
+/ᵊ/ | 弱元音上标符号 | 表示一个极短、几乎听不见的 /ə/，也称为 epenthetic vowel（插入元音）或 transitional vowel（过渡元音） 
+
+**Syllabic -m** （较少见）  
+
+
+
+单词 | 普通音标 | 成音节音标 | 音节数
+-- | -- | -- | --
+rhythm | /ˈrɪð.əm/ | /ˈrɪð.m̩/ | 2
+socialism | /ˈsəʊʃəlɪz.əm/ | /ˈsəʊʃəlɪz.m̩/ | 4（最后一音节为 /m̩/）
+prism | /ˈprɪzəm/ | ˈprɪzm/ | 2
+system | /ˈsɪstəm/ | /ˈsɪstm/ | 2
+
 
 
 
