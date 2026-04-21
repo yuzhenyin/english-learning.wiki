@@ -18,4 +18,17 @@ But sometimes the nucleus is a syllabic consonant, replacing the schwa /ǝ/ in a
 如何识别和发音？
 识别方法：
 * 单词以 -ten、-den、-son、-zen、-en、-on 结尾 → 很可能是成音节 /n/
-* 单词以 -tle、-dle、-ple、-ble、-cle、-gle、-kle、-zel 结尾 → 很可能是成音节 /l/
+* 单词以 -tle、-dle、-ple、-ble、-cle、-gle、-kle、-zel 结尾 → 很可能是成音节 /l/  
+
+
+特征 | 说明
+-- | --
+定义 | 辅音自己形成音节，不需要元音
+常见辅音 | /n/、/l/、/m/
+典型拼写 | -en, -on, -le, -el, -ism
+例子 | lesson (/ˈles.n̩/), table (/ˈteɪ.bl̩/)
+发音要点 | 不要额外加 /ə/，让辅音直接成为音节核心
+听力价值 | 帮助你准确判断音节数和听写这类单词
+
+
+
