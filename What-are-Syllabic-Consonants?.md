@@ -45,15 +45,7 @@ socialism | /ˈsəʊʃəlɪz.əm/ | /ˈsəʊʃəlɪz.m̩/ | 4（最后一音节�
 prism | /ˈprɪzəm/ | ˈprɪzm/ | 2
 system | /ˈsɪstəm/ | /ˈsɪstm/ | 2
 
-
-**Syllabic -ŋ**  
-
-broken  /'brəʊkᵊn/ → /ˈbrəʊkn̩/ or /ˈbrəʊkŋ̍ /  
-
-
 **Syllabic -n** (最常见)   
-
-
 
 单词 | 普通音标 | 成音节音标 | 音节数
 -- | -- | -- | --
@@ -62,6 +54,32 @@ button | /ˈbʌt.ən/ | /ˈbʌt.n̩/ | 2
 garden | /ˈɡɑːd.ən/ | /ˈɡɑːd.n̩/ | 2
 sudden | /ˈsʌd.ən/ | /ˈsʌd.n̩/ | 2
 written | /ˈrɪt.ən/ | /ˈrɪt.n̩/ | 2
+
+
+**Syllabic -ŋ**  
+
+broken  /'brəʊkᵊn/ → /ˈbrəʊkn̩/ or /ˈbrəʊkŋ̍ /  
+
+
+**Syllabic -l**  
+单词 | 普通音标 | 成音节音标 | 音节数
+-- | -- | -- | --
+table | /ˈteɪ.bəl/ | /ˈteɪ.bl̩/ | 2
+bottle | /ˈbɒt.əl/ | /ˈbɒt.l̩/ | 2
+pencil | /ˈpen.səl/ | /ˈpen.sl̩/ | 2
+little | /ˈlɪt.əl/ | /ˈlɪt.l̩/ | 2
+
+**Syllabic -r**  
+This usually only occurs in Rhotic accents.  (most American accents but not usually British English accents)
+e.g. perhaps /pə'hæps/ → /pr'æps/  
+
+当人们在对话中快速说出这个词的时候，听起来是软舌/r/  
+
+**Question？**
+Can one word contains several syllabic consonants?  
+The answer is YES.  
+e.g. national /'næʃnəl/ → /'næʃn̩l̩/  
+     veteran  /'vetərən/ → /'vetrn̩/  
 
 
 美式IPA，用短竖线在成音节辅音音素下面标注
