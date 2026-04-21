@@ -32,3 +32,11 @@ But sometimes the nucleus is a syllabic consonant, replacing the schwa /ǝ/ in a
 
 
 
+
+符号 | 名称 | 含义
+-- | -- | --
+/ᵊ/ | 弱元音上标符号 | 表示一个极短、几乎听不见的 /ə/，也称为 epenthetic vowel（插入元音）或 transitional vowel（过渡元音）
+
+
+
+
