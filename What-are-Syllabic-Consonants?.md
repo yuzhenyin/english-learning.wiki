@@ -38,14 +38,31 @@ The sounds are /m, n, ŋ, r, l/
 
 **Syllabic -m** （较少见）  
 
-
-
 单词 | 普通音标 | 成音节音标 | 音节数
 -- | -- | -- | --
 rhythm | /ˈrɪð.əm/ | /ˈrɪð.m̩/ | 2
 socialism | /ˈsəʊʃəlɪz.əm/ | /ˈsəʊʃəlɪz.m̩/ | 4（最后一音节为 /m̩/）
 prism | /ˈprɪzəm/ | ˈprɪzm/ | 2
 system | /ˈsɪstəm/ | /ˈsɪstm/ | 2
+
+
+**Syllabic -ŋ**  
+
+broken  /'brəʊkᵊn/ → /ˈbrəʊkn̩/ or /ˈbrəʊkŋ̍ /  
+
+
+**Syllabic -n** (最常见)   
+
+
+
+单词 | 普通音标 | 成音节音标 | 音节数
+-- | -- | -- | --
+lesson | /ˈles.ən/ | /ˈles.n̩/ | 2
+button | /ˈbʌt.ən/ | /ˈbʌt.n̩/ | 2
+garden | /ˈɡɑːd.ən/ | /ˈɡɑːd.n̩/ | 2
+sudden | /ˈsʌd.ən/ | /ˈsʌd.n̩/ | 2
+written | /ˈrɪt.ən/ | /ˈrɪt.n̩/ | 2
+
 
 美式IPA，用短竖线在成音节辅音音素下面标注
 n̩：复制 n̩ 直接使用
