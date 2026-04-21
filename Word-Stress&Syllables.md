@@ -9,6 +9,7 @@ The syllable is stressed.
   
 syllable = small unit containing only one vowel sound 
 primary stress: within a word only one syllable is stressed.  
+Syllables are the small building units within a word. Each syllable has only got one vowel sound (sound-not letter)   
 
 Not all syllable are the same in a word, some are long&loud, some are short&quiet, some are in between, we call these：   
 **3 Types of word stress:**  
