@@ -1,4 +1,4 @@
-**What is syllabic consonant?**。
+**What is syllabic consonant?**  
 =a consonant that has the quality of a vowel (vocalic consonant)  
 A syllabic consonant can therefore form a syllable on its own, without the need of another ‘real’ vowel.  
 
