@@ -8,7 +8,7 @@ lit.tle   ta.ble
 gar.den   happ.y  
 per.fect  ear.ly  
 
-**Rule #2. Verbs with 2 syllables are often stressed on the 2nd syllable  **
+**Rule #2. Verbs with 2 syllables are often stressed on the 2nd syllable**
 
 ***
 
@@ -21,7 +21,7 @@ im·prove | improve | /ɪmˈpruːv/ | v. | 改善；提高
 be·lieve | believe | /bɪˈliːv/ | v. | 相信；认为
 a·void | avoid | /əˈvɔɪd/ | v. | 避免；避开
 
-**Rule #3. Words that can be nouns & verbs  **
+**Rule #3. Words that can be nouns & verbs**
 
 ***
 
@@ -35,7 +35,7 @@ sus.pect | su.spect
 
 [更多同形异类词详见](https://github.com/yuzhenyin/english-learning/wiki/Heteronyms---Heterophones%EF%BC%88%E5%90%8C%E5%BD%A2%E5%BC%82%E7%B1%BB%E8%AF%8D%EF%BC%89)  
 
-**Rule #4. Prefixes & suffixes are usually not stressed. ** 
+**Rule #4. Prefixes & suffixes are usually not stressed.** 
 
 ***
 
@@ -70,7 +70,7 @@ teapot | tea.pot | 第一音节 | 茶壶
 moonlight | moon.light | 第一音节 | 月光
 bathroom | bath.room | 第一音节 | 浴室
 
-**Rules #6. Compound adjectives ** 
+**Rules #6. Compound adjectives** 
 ***
 
 重音位置 | 常见构成方式 | 典型例子 | 重音模式 | 规律说明
@@ -83,7 +83,7 @@ bathroom | bath.room | 第一音节 | 浴室
 
 
 
-**Rule #7. Phrasal verbs are stressed on the particles(小品词), **   
+**Rule #7. Phrasal verbs are stressed on the particles(小品词)**   
            because the particle makes the big difference, it changes the meaning of turn.  
 
 ***
