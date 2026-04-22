@@ -53,7 +53,7 @@ e.g. pho.to.graph [/'fəʊtəɡrɑːf/] vs pho.to.grapher [/fə'tɒɡrəfə(r)/]
 
 ***
 
-are put together by two nouns to create a new noun with new meaning  
+Common nouns are put together by two nouns to create a new noun with new meaning.    
 
 Compound Noun | 音节划分 | 重音位置 | 中文释义
 -- | -- | -- | --
