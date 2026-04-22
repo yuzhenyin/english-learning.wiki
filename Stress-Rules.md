@@ -1,5 +1,5 @@
 What are the rules?  How do we know which syllable is stressed?  
-**Rule #1. Common nouns & adjective with 2 syllables are usually stressed on the 1st syllable.  **
+**Rule #1. Common nouns & adjective with 2 syllables are usually stressed on the 1st syllable.**
 
 ***
 
