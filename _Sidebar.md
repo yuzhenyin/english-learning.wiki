@@ -8,6 +8,6 @@
   - [[Intonation in English‐INTRO]]  
 - [[Word Stress&Syllables]]  
   - [[Stress Rules]]  
-      - [[Heteronyms Heterophones（同形异类词)]]     
+     - [[Heteronyms Heterophones（同形异类词)]]     
   - [[What are Syllabic Consonants?]]  
   
