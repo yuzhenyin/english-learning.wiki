@@ -16,6 +16,7 @@ not – note | /ɒ/ vs /əʊ/ | 不 vs 笔记
 cot – caught | /ɒ/ vs /ɔː/ | 婴儿床 vs 抓住
 
 2. 辅音对立  
+
 对立对 | 区别 | 含义
 -- | -- | --
 fan – van | /f/ vs /v/ | 风扇 vs 货车
