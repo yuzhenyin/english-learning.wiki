@@ -1,5 +1,4 @@
 # What is minimal pairs? 
-***
 
 A minimal pair in English is a pair of words that differs only in one sound (=in one phoneme).  
 The two words of a minimal pair have a different meaning.  
